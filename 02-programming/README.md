@@ -4,9 +4,9 @@ My notes and small tools for learning to write security tools in Python. Everyth
 
 ## Contents
 
-1. [Port scanner](01-port-scanner/README.md): a TCP connect port scanner, first single-threaded, then threaded with command-line options
+1. [Port scanner](01-port-scanner/README.md): a TCP connect port scanner, first single-threaded, then threaded with command-line options, then with banner grabbing
 
 ## Progress
 
-- [ ] Port scanner (version 3 with banner grabbing is still to do)
+- [x] Port scanner (versions 1 to 3)
 - [ ] Subdomain or directory brute-forcer
