@@ -1,0 +1,16 @@
+# Security Basics
+
+My notes on the ideas behind security work: what I am protecting, how attacks are organized, and the rules I work under. Each note has small labs that I ran myself on my own machines.
+
+## Contents
+
+1. [The CIA triad and risk](01-cia-and-risk.md): confidentiality, integrity and availability, with a lab for each, and a simple view of risk
+
+## Progress
+
+- [x] CIA triad and risk
+- [ ] Hashing and encryption
+- [ ] Pentest methodology
+- [ ] OWASP Top 10 overview
+- [ ] MITRE ATT&CK
+- [ ] Legal basics and ethics
