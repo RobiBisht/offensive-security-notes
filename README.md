@@ -15,9 +15,10 @@ This repository is for educational use only. I never test systems that I do not 
 
 | Folder | Topic | Status |
 |---|---|---|
-| [01-foundations](01-foundations/README.md) | Linux, networking, Windows basics, OverTheWire Bandit | In progress |
+| [01-foundations](01-foundations/README.md) | Linux, networking, Windows basics, OverTheWire Bandit | Done, Bandit notes still in progress |
+| [02-programming](02-programming/README.md) | Python security tools: port scanner, directory brute-forcer | In progress |
 
-More folders (Python for security, recon, web hacking, network pentesting, privilege escalation, Active Directory, reports) will be added as I finish each phase.
+More folders (recon, web hacking, network pentesting, privilege escalation, Active Directory, reports) will be added as I finish each phase.
 
 ## How the notes are written
 
