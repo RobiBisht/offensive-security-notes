@@ -17,7 +17,7 @@ This repository is for educational use only. I never test systems that I do not 
 |---|---|---|
 | [01-foundations](01-foundations/README.md) | Linux, networking, Windows basics, OverTheWire Bandit | Done, Bandit notes still in progress |
 | [02-programming](02-programming/README.md) | Python security tools: port scanner, directory brute-forcer, hash identifier | In progress |
-| [03-security-basics](03-security-basics/README.md) | CIA triad and risk, hashing and encryption, pentest methodology, more topics to come | In progress |
+| [03-security-basics](03-security-basics/README.md) | CIA triad and risk, hashing and encryption, pentest methodology, OWASP Top 10, more topics to come | In progress |
 
 More folders (recon, web hacking, network pentesting, privilege escalation, Active Directory, reports) will be added as I finish each phase.
 
