@@ -15,6 +15,8 @@ Hashing, encoding and encryption look similar, because all three turn readable d
 
 I used encryption in my [CIA triad lab](01-cia-and-risk.md), where the file could only be read back with the right password. For public and private keys, I made an SSH key pair in my [Linux SSH notes](../01-foundations/01-linux/04-ssh-and-networking.md).
 
+I also wrote a small tool that lists which hash algorithm a hash could come from, based on its length and format: [hash identifier](../02-programming/03-hash-identifier/README.md).
+
 ## Lab 1: What a hash does
 
 I hashed the word `hello` twice, then a word with one letter changed, and then compared the length of three algorithms.
