@@ -8,6 +8,7 @@ My notes on the ideas behind security work: what I am protecting, how attacks ar
 2. [Hashing, encoding and encryption](02-hashing-and-encryption.md): how the three differ, with a lab for each, and why passwords need a salt
 3. [Pentest methodology](03-pentest-methodology.md): the phases of a test, shown on a small test of my own lab, with a short findings report
 4. [OWASP Top 10 overview](04-owasp-top10-overview.md): the 2025 list, with hands-on labs for three of the ten categories
+5. [MITRE ATT&CK notes](05-mitre-attack-notes.md): tactics and techniques, with my own test steps mapped to ATT&CK IDs
 
 ## Progress
 
@@ -15,5 +16,5 @@ My notes on the ideas behind security work: what I am protecting, how attacks ar
 - [x] Hashing and encryption
 - [x] Pentest methodology
 - [x] OWASP Top 10 overview
-- [ ] MITRE ATT&CK
+- [x] MITRE ATT&CK
 - [ ] Legal basics and ethics
